@@ -38,6 +38,8 @@
 - [导入文件为何先进入编辑器](docs/12-import-before-save.md)
 - [构建脚本怎样把工作台装进一个入口](docs/13-worker-build-entry.md)
 - [为什么已有密钥还需要发表开关](docs/14-publish-feature-gate.md)
+- [搜索稿件如何改变列表](docs/15-local-library-search.md)
+- [导出按钮保存的是当前表单](docs/16-current-form-export.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -79,5 +81,7 @@ The notes below are currently written in Chinese:
 - [Why imported files open in the editor first](docs/12-import-before-save.md)
 - [How the Worker build creates one entrypoint](docs/13-worker-build-entry.md)
 - [Why publishing needs an explicit switch](docs/14-publish-feature-gate.md)
+- [How local library search filters drafts](docs/15-local-library-search.md)
+- [Exporting the current editor form](docs/16-current-form-export.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
