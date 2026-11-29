@@ -42,6 +42,7 @@
 - [导出按钮保存的是当前表单](docs/16-current-form-export.md)
 - [本地测试怎样模拟数据库接口](docs/17-local-database-adapter.md)
 - [配置不完整时，入口怎样返回错误](docs/18-configuration-entry-checks.md)
+- [微信请求失败后，程序怎样给出提示](docs/19-wechat-request-errors.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -87,5 +88,6 @@ The notes below are currently written in Chinese:
 - [Exporting the current editor form](docs/16-current-form-export.md)
 - [Adapting SQLite for local request tests](docs/17-local-database-adapter.md)
 - [Validating configuration at the request entrypoint](docs/18-configuration-entry-checks.md)
+- [How upstream WeChat errors become actionable messages](docs/19-wechat-request-errors.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
