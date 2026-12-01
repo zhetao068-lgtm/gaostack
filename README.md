@@ -43,6 +43,8 @@
 - [本地测试怎样模拟数据库接口](docs/17-local-database-adapter.md)
 - [配置不完整时，入口怎样返回错误](docs/18-configuration-entry-checks.md)
 - [微信请求失败后，程序怎样给出提示](docs/19-wechat-request-errors.md)
+- [保存草稿时，哪些字段会被接受](docs/20-draft-validation.md)
+- [稿件列表为何只读取元数据](docs/21-list-projection.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -89,5 +91,7 @@ The notes below are currently written in Chinese:
 - [Adapting SQLite for local request tests](docs/17-local-database-adapter.md)
 - [Validating configuration at the request entrypoint](docs/18-configuration-entry-checks.md)
 - [How upstream WeChat errors become actionable messages](docs/19-wechat-request-errors.md)
+- [Which draft fields are accepted on save](docs/20-draft-validation.md)
+- [Why the article list reads metadata](docs/21-list-projection.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
