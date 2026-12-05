@@ -46,6 +46,8 @@
 - [保存草稿时，哪些字段会被接受](docs/20-draft-validation.md)
 - [稿件列表为何只读取元数据](docs/21-list-projection.md)
 - [关闭自动执行后，旧接口怎样回应](docs/22-retired-automation-routes.md)
+- [切换手机工作台时，焦点去了哪里](docs/23-mobile-view-focus.md)
+- [同一段正文，为什么有三种长度](docs/24-editor-character-count.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -95,5 +97,7 @@ The notes below are currently written in Chinese:
 - [Which draft fields are accepted on save](docs/20-draft-validation.md)
 - [Why the article list reads metadata](docs/21-list-projection.md)
 - [How retired automation routes respond](docs/22-retired-automation-routes.md)
+- [Where focus goes when switching mobile views](docs/23-mobile-view-focus.md)
+- [Why one draft has three different lengths](docs/24-editor-character-count.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
