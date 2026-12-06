@@ -48,6 +48,8 @@
 - [关闭自动执行后，旧接口怎样回应](docs/22-retired-automation-routes.md)
 - [切换手机工作台时，焦点去了哪里](docs/23-mobile-view-focus.md)
 - [同一段正文，为什么有三种长度](docs/24-editor-character-count.md)
+- [长文另存后，每篇分稿带走哪些字段](docs/25-split-draft-fields.md)
+- [阅读预览如何显示当前编辑内容](docs/26-local-reading-preview.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -99,5 +101,7 @@ The notes below are currently written in Chinese:
 - [How retired automation routes respond](docs/22-retired-automation-routes.md)
 - [Where focus goes when switching mobile views](docs/23-mobile-view-focus.md)
 - [Why one draft has three different lengths](docs/24-editor-character-count.md)
+- [Which fields carry over to split drafts](docs/25-split-draft-fields.md)
+- [How reading preview displays the current draft](docs/26-local-reading-preview.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
