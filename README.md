@@ -50,6 +50,8 @@
 - [同一段正文，为什么有三种长度](docs/24-editor-character-count.md)
 - [长文另存后，每篇分稿带走哪些字段](docs/25-split-draft-fields.md)
 - [阅读预览如何显示当前编辑内容](docs/26-local-reading-preview.md)
+- [复制稿件时，第一次保存会写到哪里](docs/27-copy-as-new-draft.md)
+- [稿件库怎样区分空列表和读取失败](docs/28-library-empty-states.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -103,5 +105,7 @@ The notes below are currently written in Chinese:
 - [Why one draft has three different lengths](docs/24-editor-character-count.md)
 - [Which fields carry over to split drafts](docs/25-split-draft-fields.md)
 - [How reading preview displays the current draft](docs/26-local-reading-preview.md)
+- [Where the first save of a copied draft goes](docs/27-copy-as-new-draft.md)
+- [How the library distinguishes empty results from load failures](docs/28-library-empty-states.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
