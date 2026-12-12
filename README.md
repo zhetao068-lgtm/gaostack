@@ -52,6 +52,8 @@
 - [阅读预览如何显示当前编辑内容](docs/26-local-reading-preview.md)
 - [复制稿件时，第一次保存会写到哪里](docs/27-copy-as-new-draft.md)
 - [稿件库怎样区分空列表和读取失败](docs/28-library-empty-states.md)
+- [为什么有发表记录的稿件不能直接改正文](docs/29-draft-edit-lock.md)
+- [查公众号回执时，哪些结果会改变发表状态](docs/30-publication-receipt-outcomes.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -107,5 +109,7 @@ The notes below are currently written in Chinese:
 - [How reading preview displays the current draft](docs/26-local-reading-preview.md)
 - [Where the first save of a copied draft goes](docs/27-copy-as-new-draft.md)
 - [How the library distinguishes empty results from load failures](docs/28-library-empty-states.md)
+- [Why publication records lock draft edits](docs/29-draft-edit-lock.md)
+- [Which receipt outcomes change publication state](docs/30-publication-receipt-outcomes.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
