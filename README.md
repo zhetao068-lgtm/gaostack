@@ -54,6 +54,8 @@
 - [稿件库怎样区分空列表和读取失败](docs/28-library-empty-states.md)
 - [为什么有发表记录的稿件不能直接改正文](docs/29-draft-edit-lock.md)
 - [查公众号回执时，哪些结果会改变发表状态](docs/30-publication-receipt-outcomes.md)
+- [手机和桌面的保存按钮怎样共用一个表单](docs/31-shared-save-form.md)
+- [回执、历史排期和历史演练取哪些稿件](docs/32-record-tab-membership.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -111,5 +113,7 @@ The notes below are currently written in Chinese:
 - [How the library distinguishes empty results from load failures](docs/28-library-empty-states.md)
 - [Why publication records lock draft edits](docs/29-draft-edit-lock.md)
 - [Which receipt outcomes change publication state](docs/30-publication-receipt-outcomes.md)
+- [How mobile and desktop save buttons share a form](docs/31-shared-save-form.md)
+- [How the records tabs select articles](docs/32-record-tab-membership.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
