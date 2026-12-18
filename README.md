@@ -57,6 +57,7 @@
 - [手机和桌面的保存按钮怎样共用一个表单](docs/31-shared-save-form.md)
 - [回执、历史排期和历史演练取哪些稿件](docs/32-record-tab-membership.md)
 - [取消历史排期时，稿件怎样回到草稿](docs/33-cancel-historical-queue.md)
+- [移除封面后，什么时候才会保存到稿件库](docs/34-remove-draft-cover.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -117,5 +118,6 @@ The notes below are currently written in Chinese:
 - [How mobile and desktop save buttons share a form](docs/31-shared-save-form.md)
 - [How the records tabs select articles](docs/32-record-tab-membership.md)
 - [How canceling a historical queue entry restores a draft](docs/33-cancel-historical-queue.md)
+- [When removing a cover updates the draft library](docs/34-remove-draft-cover.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
