@@ -59,6 +59,7 @@
 - [取消历史排期时，稿件怎样回到草稿](docs/33-cancel-historical-queue.md)
 - [移除封面后，什么时候才会保存到稿件库](docs/34-remove-draft-cover.md)
 - [更改分篇长度后，为什么要重新生成预览](docs/35-split-preview-reset.md)
+- [保存请求成功后，为什么界面还要重新读取稿件](docs/36-save-and-readback.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -121,5 +122,6 @@ The notes below are currently written in Chinese:
 - [How canceling a historical queue entry restores a draft](docs/33-cancel-historical-queue.md)
 - [When removing a cover updates the draft library](docs/34-remove-draft-cover.md)
 - [Why a new split length calls for a fresh preview](docs/35-split-preview-reset.md)
+- [Why saving is followed by reading the draft again](docs/36-save-and-readback.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
