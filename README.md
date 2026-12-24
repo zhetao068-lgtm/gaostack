@@ -61,6 +61,7 @@
 - [更改分篇长度后，为什么要重新生成预览](docs/35-split-preview-reset.md)
 - [保存请求成功后，为什么界面还要重新读取稿件](docs/36-save-and-readback.md)
 - [接口返回错误时，编辑器从哪里取得提示](docs/37-client-response-decoding.md)
+- [操作失败时，提示为何出现在不同位置](docs/38-feedback-placement.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -125,5 +126,6 @@ The notes below are currently written in Chinese:
 - [Why a new split length calls for a fresh preview](docs/35-split-preview-reset.md)
 - [Why saving is followed by reading the draft again](docs/36-save-and-readback.md)
 - [Where the editor gets API error messages](docs/37-client-response-decoding.md)
+- [How the editor places action feedback](docs/38-feedback-placement.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
