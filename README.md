@@ -63,6 +63,7 @@
 - [接口返回错误时，编辑器从哪里取得提示](docs/37-client-response-decoding.md)
 - [操作失败时，提示为何出现在不同位置](docs/38-feedback-placement.md)
 - [稿件列表按更新时间排序时，SQLite 怎样使用索引](docs/39-library-query-index.md)
+- [一个汉字跨越两个数据块时，请求体怎样解码](docs/40-streamed-json-decoding.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -129,5 +130,6 @@ The notes below are currently written in Chinese:
 - [Where the editor gets API error messages](docs/37-client-response-decoding.md)
 - [How the editor places action feedback](docs/38-feedback-placement.md)
 - [How SQLite uses an index to order the draft list](docs/39-library-query-index.md)
+- [How streamed JSON decodes a character across chunks](docs/40-streamed-json-decoding.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
