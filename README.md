@@ -65,6 +65,7 @@
 - [稿件列表按更新时间排序时，SQLite 怎样使用索引](docs/39-library-query-index.md)
 - [一个汉字跨越两个数据块时，请求体怎样解码](docs/40-streamed-json-decoding.md)
 - [发表请求报错后，为什么还要打开原稿](docs/41-publication-readback.md)
+- [打开一篇稿件时，接口怎样附上发表记录](docs/42-draft-detail-response.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -133,5 +134,6 @@ The notes below are currently written in Chinese:
 - [How SQLite uses an index to order the draft list](docs/39-library-query-index.md)
 - [How streamed JSON decodes a character across chunks](docs/40-streamed-json-decoding.md)
 - [Why the editor reopens a draft after a publication error](docs/41-publication-readback.md)
+- [How draft details include publication records](docs/42-draft-detail-response.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
