@@ -68,6 +68,7 @@
 - [打开一篇稿件时，接口怎样附上发表记录](docs/42-draft-detail-response.md)
 - [载入示例后，稿件什么时候进入云端库](docs/43-sample-draft-lifecycle.md)
 - [稿件库不可用时，为什么工作台页面还能打开](docs/44-static-assets-without-storage.md)
+- [封面压缩结束后，浏览器怎样释放位图](docs/45-cover-bitmap-cleanup.md)
 
 这些是基于仓库实现和本地测试的工程文章。安全边界与部署注意事项见 [SECURITY.md](SECURITY.md)。
 
@@ -139,5 +140,6 @@ The notes below are currently written in Chinese:
 - [How draft details include publication records](docs/42-draft-detail-response.md)
 - [When a sample draft enters the cloud library](docs/43-sample-draft-lifecycle.md)
 - [Why the workbench can load while storage is unavailable](docs/44-static-assets-without-storage.md)
+- [How the browser releases a bitmap after cover compression](docs/45-cover-bitmap-cleanup.md)
 
 See [SECURITY.md](SECURITY.md) for deployment safeguards and reporting security issues.
