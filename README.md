@@ -10,6 +10,8 @@
 - 通过官方公众号接口逐篇发布，保存提交编号和公开链接。图文所需权限以账号后台为准。
 - 账号密钥仅在服务端使用，稿件库仅供部署者访问。发表默认关闭，启用后也需要逐篇确认。
 
+**制作日常** · [换一张封面，走一遍写稿流程](docs/devlog/2027-01-02-cover-and-preview.md)
+
 **喜欢稿栈？** [了解如何支持项目](docs/support.md)。
 
 ## 运行和部署
@@ -79,6 +81,8 @@
 - Import plain text, Markdown, or JSON. Split long articles without losing any text.
 - Submit articles individually through the official WeChat API. Track the submission ID and retrieve the public article link after WeChat confirms publication.
 - Keep drafts behind HTTPS and password authentication. WeChat credentials stay on the server, and publishing is disabled by default.
+
+**Dev log (Chinese)** · [Try the draft cover and preview workflow](docs/devlog/2027-01-02-cover-and-preview.md)
 
 **Find GaoStack useful?** [Support the project](docs/support.md).
 
